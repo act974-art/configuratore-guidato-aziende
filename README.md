@@ -11,7 +11,15 @@ Skill per Claude che configura l'intelligenza artificiale per un'azienda di qual
    - checklist di installazione numerata e test di collaudo.
 3. **Accompagna l'installazione** un passo alla volta.
 
-Settori già previsti: lusso e gioielleria, retail ed e-commerce, ristorazione, studi professionali, salute e benessere, artigianato B2B, immobiliare e turismo. Gli altri vengono adattati.
+**Opzioni**
+- **Versione rapida** (10 domande, circa 10 minuti) o **completa**.
+- **Percorso individuale** (piano Pro/Max, una persona) o **Team** (più persone, permessi per Progetto).
+- **Ripresa**: a ogni blocco la skill mostra un riepilogo; incollalo in una nuova chat con "riprendi" per continuare.
+- **Privacy rafforzata** per salute, benessere e studi professionali: cosa non caricare mai e anonimizzazione obbligatoria.
+
+Una prova completa su un'azienda inventata è in [esempi/prova-azienda-inventata.md](esempi/prova-azienda-inventata.md).
+
+Settori già previsti: lusso e gioielleria, retail ed e-commerce, ristorazione, studi professionali, salute e benessere, integratori e cosmetici, artigianato B2B, immobiliare e turismo. Gli altri vengono adattati.
 
 Account, pagamento e creazione dei Progetti di Claude restano manuali: la skill li riduce a copia e incolla.
 
