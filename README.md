@@ -1,0 +1,30 @@
+# configuratore-guidato-aziende
+
+Skill per Claude che configura l'intelligenza artificiale per un'azienda di qualsiasi settore, anche con più attività da tenere separate, facendo domande semplici.
+
+## Cosa fa
+1. **Intervista a blocchi**: attività, clienti, tono di voce, regole operative, catalogo. Si possono caricare listini, cataloghi o PDF: i dati vengono letti da lì.
+2. **Genera un kit già compilato** per ogni attività:
+   - Project Instructions pronte da incollare, con firewall tra attività, regola anti-invenzione dei dati e regole privacy;
+   - Knowledge Base (catalogo, identità e tono, policy e FAQ, calendario);
+   - prompt per 5 agenti a prefisso: `[AGENTE SITO]`, `[AGENTE SOCIAL]`, `[AGENTE VIDEO]`, un agente operativo adatto al settore, `[AGENTE REVISORE]`;
+   - checklist di installazione numerata e test di collaudo.
+3. **Accompagna l'installazione** un passo alla volta.
+
+Settori già previsti: lusso e gioielleria, retail ed e-commerce, ristorazione, studi professionali, salute e benessere, artigianato B2B, immobiliare e turismo. Gli altri vengono adattati.
+
+Account, pagamento e creazione dei Progetti di Claude restano manuali: la skill li riduce a copia e incolla.
+
+## Installazione
+1. Scarica il file `configuratore-guidato-aziende.zip` da questo repository (aprilo e premi **Download raw file**).
+2. In Claude: **Settings > Capabilities**, attiva **Code execution and file creation** (sui piani Team/Enterprise lo attiva un owner).
+3. Vai su [claude.ai/plugins](https://claude.ai/plugins) > **Add** > **Upload plugin** e carica lo zip della cartella. Nelle versioni con **Customize > Skills**: **+** > **Create skill** > **Upload a skill**.
+4. Apri una chat e scrivi: *"Configura Claude per la mia attività"*.
+
+Guida ufficiale: [Use skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
+
+## Skill collegata
+Per chi ha già un brief completo e vuole solo il progetto architetturale, esiste un approccio complementare (blueprint da brief). Questa skill parte invece da zero con le domande.
+
+## Licenza
+MIT
