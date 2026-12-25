@@ -16,6 +16,8 @@ Skill per Claude che configura l'intelligenza artificiale per un'azienda di qual
 - **Percorso individuale** (piano Pro/Max, una persona) o **Team** (più persone, permessi per Progetto).
 - **Ripresa**: a ogni blocco la skill mostra un riepilogo; incollalo in una nuova chat con "riprendi" per continuare.
 - **Privacy rafforzata** per salute, benessere e studi professionali: cosa non caricare mai e anonimizzazione obbligatoria.
+- **Moduli aggiuntivi** da attivare secondo il settore: amministrazione e solleciti, preventivi con calcoli verificati, scadenzario adempimenti, import dal gestionale, risposte a recensioni e commenti, prospezione B2B, diario del progetto.
+- **Revisore anti "testo da macchina"** e regole per la SEO locale nell'agente sito.
 
 Una prova completa su un'azienda inventata è in [esempi/prova-azienda-inventata.md](esempi/prova-azienda-inventata.md).
 

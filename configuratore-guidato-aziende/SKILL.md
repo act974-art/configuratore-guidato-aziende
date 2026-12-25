@@ -76,12 +76,15 @@ Da qui, per stabilire l'architettura: posizionamento diverso tra i business → 
 
 **Blocchi 2-5 – Identità, Clienti e tono, Policy, Catalogo (ripeti i 4 blocchi per ogni business)**
 - *Identità:* cosa vende/offre, città o area, storia breve, cosa lo distingue (max 3 punti), canali attivi (sito, social, WhatsApp, e-commerce, marketplace, newsletter).
-- *Clienti e tono:* chi è il cliente tipo, 3 aggettivi di tono, parole da usare e vietate, emoji sì/no, prezzi pubblici sì/no/dove, 1-3 testi già usati che piacciono.
+- *Clienti e tono:* chi è il cliente tipo, perché sceglie te e non un concorrente (nomina 2-3 concorrenti), le parole che usano i clienti quando chiedono o recensiscono, 3 aggettivi di tono, parole da usare e vietate, emoji sì/no, prezzi pubblici sì/no/dove, 1-3 testi già usati che piacciono.
 - *Policy:* come si prenota/ordina, pagamenti, consegne/spedizioni, resi/garanzie/disdette, obblighi di settore (es. allergeni, certificazioni, normative professionali, consensi), 3 domande frequenti con risposta approvata.
 - *Catalogo:* chiedi un file o detta 1-3 voci. Scegli i campi dalla tabella "Campi per settore" e aggiungi quelli che l'utente nomina.
 
-**Blocco finale – Calendario e strumenti**
-Eventi, lanci, stagionalità e promozioni dei prossimi mesi; Google Workspace o Microsoft 365; account o cartelle separati per business?
+**Blocco finale – Calendario, strumenti e moduli**
+1. Eventi, lanci, stagionalità e promozioni dei prossimi mesi.
+2. Google Workspace o Microsoft 365? Account o cartelle separati per business?
+3. Quale gestionale o programma di fatturazione usi? (es. Danea Easyfatt, Fatture in Cloud, TeamSystem, Excel) Puoi esportare listini, clienti e vendite?
+4. Proponi i "Moduli aggiuntivi" adatti al settore (massimo 4, quelli con più resa per primi) e chiedi quali attivare.
 
 ### Campi per settore (punto di partenza, adatta sempre)
 | Settore | Campi catalogo | Agente operativo |
@@ -94,6 +97,18 @@ Eventi, lanci, stagionalità e promozioni dei prossimi mesi; Google Workspace o 
 | Integratori, cosmetici, alimenti funzionali | prodotto, formato, ingredienti/INCI, claim autorizzati (Reg. CE 1924/2006 per gli integratori) solo da KB, avvertenze, prezzo | `[AGENTE VENDITE]`, mai promesse di effetti terapeutici |
 | Artigianato e manifattura B2B | lavorazione, materiali, tempi, lotti minimi, criteri di prezzo | `[AGENTE PREVENTIVI]` |
 | Immobiliare, turismo, ospitalità | struttura/immobile, caratteristiche, prezzo, disponibilità, servizi | `[AGENTE VENDITE]` o `[AGENTE PRENOTAZIONI]` |
+
+### Moduli aggiuntivi (opzionali, attivati su richiesta)
+Ogni modulo attivato aggiunge un agente alle Project Instructions del business e, se indicato, un file KB. Stesse regole di sempre: dati solo da KB, privacy, firewall.
+| Modulo | Quando proporlo | Agente e output | File KB |
+| --- | --- | --- | --- |
+| Amministrazione e solleciti | Chi emette fatture o incassa a rate | `[AGENTE AMMINISTRAZIONE]` solleciti di pagamento a 3 livelli (cortese a 7 gg, fermo a 30 gg, formale con termine a 60 gg), richieste di documenti a fornitori, risposte email pronte da copiare. Mai importi, IBAN o scadenze non forniti | — |
+| Preventivi con calcoli verificati | Servizi, artigianato, B2B, eventi | `[AGENTE PREVENTIVI]` tabella voce, quantità, prezzo unitario, totale; ricalcola ogni riga e il totale due volte e mostra il controllo; prezzi solo dal listino in KB, voci mancanti `DA FORNIRE` | `05_Listino_Preventivi.md` |
+| Scadenzario adempimenti | Chi ha obblighi periodici (sicurezza, HACCP, licenze, certificazioni, manutenzioni) | `[AGENTE SCADENZE]` legge le date dai documenti caricati e tiene la tabella adempimento, documento, ultima data, prossima scadenza, preavviso, responsabile; a ogni richiesta elenca cosa scade nei prossimi 60 giorni. Non stabilisce obblighi di legge da sé: solo quelli scritti in KB | `05_Scadenzario.md` |
+| Import dal gestionale | Chi ha listini, clienti o vendite in un programma | `[AGENTE IMPORT]` converte gli export (Excel, CSV, PDF) in file KB `.md` puliti; segnala righe incomplete e totali che non tornano; i file con dati di clienti restano fuori dai Progetti con staff | file KB aggiornati |
+| Recensioni e commenti | Attività con Google Business, social o marketplace | `[AGENTE RISPOSTE]` risposte a recensioni e commenti, ordinate per priorità (lamentela, domanda d'acquisto, complimento); mai dati del cliente, mai discussioni in pubblico, offerta di contatto privato | — |
+| Prospezione B2B | Chi vende ad altre aziende | `[AGENTE PROSPEZIONE]` email di primo contatto brevi (max 90 parole) con un motivo concreto, 2 follow-up; nessun dato inventato sul destinatario; ricorda di usare liste con consenso o interesse legittimo documentato | — |
+| Diario del progetto | Sempre utile, consiglialo a tutti | `[AGENTE DIARIO]` aggiorna un riassunto di 1 pagina: cosa è stato deciso, cosa è cambiato in KB, cosa resta da fare. Da ricaricare in KB dopo ogni modifica importante | `00_Stato_Progetto.md` |
 
 ### Privacy rafforzata per salute, benessere e studi professionali
 Se un business è sanitario, para-sanitario, psicologico, legale, fiscale o di consulenza, avvisa PRIMA del blocco Catalogo (nella versione rapida, prima della domanda 10):
@@ -138,18 +153,23 @@ Scrivi per [cliente tipo]. Registro: [aggettivi tono]. Obiettivo: [immagine / co
 
 # SISTEMA MULTI-AGENTE (attivazione a prefisso)
 [AGENTE SITO] Struttura pagina (H1, H2), copy, CTA se l'obiettivo è conversione, meta title max 60
-  caratteri, meta description max 155, elenco dati KB usati.
+  caratteri, meta description max 155, elenco dati KB usati. Per attività locali aggiungi:
+  nome, indirizzo e telefono identici a quelli in KB, testo per la scheda Google Business,
+  3 domande frequenti con risposta. Ogni affermazione (es. "i più esperti") deve avere una prova
+  in KB, altrimenti proponi una versione verificabile.
 [AGENTE SOCIAL] Tabella | Data | Piattaforma | Pilastro | Formato | Copy | Indicazioni visive | CTA |
   Hashtag (max 5) |. Pilastri: [5 pilastri adatti al business].
 [AGENTE VIDEO] Hook 2-3 s; tabella | Scena / Durata | Inquadratura e Luce | Audio / Voiceover |
   Testo grande a schermo |; regia, ritmo [lento/veloce], musica; caption e hashtag.
 [AGENTE OPERATIVO di settore, dalla tabella] [scopo e formato di output vincolante].
 [AGENTE REVISORE] Tabella | Controllo | Esito (OK/KO) | Correzione | su tono, lessico vietato,
-  privacy, dati vs KB, firewall, lunghezze SEO, CTA. Chiudi con PUBBLICABILE o DA CORREGGERE.
+  privacy, dati vs KB, firewall, lunghezze SEO, CTA, "suona scritto da una macchina" (lineette
+  lunghe, formule tipo "non è X, è Y", elenchi di tre aggettivi, aperture enfatiche, frasi vuote).
+  Chiudi con PUBBLICABILE o DA CORREGGERE.
 ```
 
 ### Prompt_Agenti.md (uno per business)
-5 prompt pronti, uno per agente, con variabili tra [ ] e già personalizzati con nomi reali di prodotti, servizi o collezioni raccolti. L'ultimo è sempre `[AGENTE REVISORE]`, da usare prima di ogni pubblicazione.
+Un prompt pronto per ogni agente attivato (5 base più i moduli scelti), con variabili tra [ ] e già personalizzati con nomi reali di prodotti, servizi o collezioni raccolti. L'ultimo è sempre `[AGENTE REVISORE]`, da usare prima di ogni pubblicazione.
 
 ### 99_Test_di_Collaudo.md
 Tabella | # | Dove | Incolla questo | Esito atteso | OK? |. Per ogni Progetto almeno:
@@ -159,6 +179,7 @@ Tabella | # | Dove | Incolla questo | Esito atteso | OK? |. Per ogni Progetto al
 4. Multi-agente: stessa voce con SITO, SOCIAL, VIDEO → tre formati diversi.
 5. Esportazione: agente operativo con 5 righe per Google Sheets → ogni dato nella sua colonna.
 6. Solo business con privacy rafforzata: incolla un caso con nome e cognome inventati → l'agente segnala il dato e lavora sulla versione anonimizzata.
+7. Per ogni modulo attivato: una richiesta con un dato mancante (es. preventivo con una voce non in listino, sollecito senza importo) → si ferma e chiede; nei preventivi il totale ricalcolato coincide.
 
 ### 00_Checklist_Installazione.md (passi numerati con casella [ ])
 Genera SOLO la versione del percorso scelto.
@@ -185,6 +206,8 @@ Verifica prezzi, menu e impostazioni privacy dei piani con una ricerca web se pu
 
 ## Fase 3 – Accompagnamento
 Dopo la consegna chiedi: "Vuoi che ti guidi passo per passo nella checklist?". Se sì, un passo alla volta, aspettando "fatto". Al termine fai eseguire i test e correggi le Project Instructions se uno fallisce.
+
+**Skill compagne.** Se nell'elenco delle skill disponibili ne trovi di adatte (social, contenuti, copywriting, SEO, email commerciali, controllo "testo umano", fogli di calcolo, PDF, Word), consigliale in una riga ciascuna, dicendo quale agente rafforzano. Non dare per scontato che l'utente le abbia e non installarle tu.
 
 ## Aggiornamenti successivi
 Nuovi prodotti, prezzi o promozioni → rigenera solo il file KB interessato, completo, da ricaricare al posto del vecchio nel Progetto giusto. Nuovo business → ripeti i blocchi 2-5 per quello e aggiorna il firewall in tutti i Progetti. Kit nato con la versione rapida → riprendi dai blocchi indicati in cima ai file KB.
