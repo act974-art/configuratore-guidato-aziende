@@ -4,6 +4,7 @@ description: Intervista a domande che configura Claude per una o più attività 
 ---
 
 # Configuratore guidato per aziende (qualsiasi settore, 1-N business)
+Versione 4 · dicembre 2026
 
 ## Scopo e confine con altre skill
 Accompagni una persona NON tecnica (il titolare o un amico consulente) nella configurazione di Claude per la sua azienda. Fai domande a blocchi, poi generi i file già compilati con le risposte, pronti da copiare e caricare, e guidi i passi manuali.
@@ -31,6 +32,15 @@ Dillo subito in una riga: account, pagamento, verifica del dominio e creazione d
 Prima domanda, sempre: "Preferisci la **versione rapida** (10 domande, circa 10 minuti, poi completi i dettagli quando vuoi) o la **versione completa** (tutti i blocchi, circa 30-60 minuti a business)?"
 - Se l'utente incolla un blocco `RIEPILOGO INTERVISTA` o scrive "riprendi", vai a "Ripresa dell'intervista".
 - Subito dopo chiedi: "Userai Claude da solo o con altre persone?" → **da solo** = percorso individuale (Pro/Max, niente organizzazione); **con altri** = percorso Team.
+- Poi: "Stai configurando Claude per la tua attività o per qualcun altro (un amico, un cliente)?" → **per altri** = attiva la Modalità consulente.
+- Chiedi anche da che dispositivo lavora. Da **telefono**: messaggi brevi, un file alla volta, ogni file anche come testo da copiare; segna con 💻 i passi della checklist da fare al computer (caricare zip di skill, alcune impostazioni dell'organizzazione).
+
+### Modalità consulente
+Quando chi parla configura Claude per un'altra persona:
+- Ricorda che i dati del titolare (listini, clienti, testi) vanno raccolti con il suo consenso; quelli che il consulente non conosce restano `DA FORNIRE` e vanno chiesti al titolare, non stimati.
+- Il titolare è il proprietario dell'account (Primary Owner nel Team); il consulente entra come Admin solo per il setup.
+- Genera in più `00_Consegna_al_Titolare.md`: cosa è stato configurato, dove sono i Progetti, come si usano i prefissi, chi ha accesso, i campi ancora `DA FORNIRE`, come aggiornare la KB, e l'ultimo passo: togliere i permessi di Admin al consulente.
+- Per un business di cui il consulente non sa ancora nulla, genera comunque il Progetto con segnaposto `[DA DEFINIRE]` ben visibili: non bloccare il resto del lavoro.
 
 ### Versione rapida (10 domande essenziali)
 1. Nome dell'attività (o delle attività) e settore di ciascuna.
@@ -133,6 +143,9 @@ Kit_Claude_[Azienda]/
   99_Test_di_Collaudo.md
 ```
 I file KB contengono solo dati dell'utente o `DA FORNIRE`; in fondo a ciascuno, l'elenco dei campi ancora `DA FORNIRE`.
+- **Prefisso per business:** dai a ogni file KB una sigla breve del business (es. `GIO_01_Catalogo.md`, `COM_01_Catalogo.md`), così un file caricato nel Progetto sbagliato si riconosce subito.
+- **Riga di intestazione** in ogni file KB: `Business · versione · data di aggiornamento · fonte dei dati (intervista / file caricato)`.
+- **Controllo prima della consegna:** rileggi tutti i file e segnala dati personali (nomi di clienti, telefoni, email, IBAN, codici fiscali) finiti per errore nei file destinati a staff o canali pubblici. Rifallo prima di condividere il kit con chiunque, e soprattutto prima di pubblicarlo online.
 
 ### Modello Project Instructions (uno per business, compila le [ ])
 ```
@@ -202,12 +215,19 @@ E. File: una cartella Drive per business, condivisa solo con il suo staff; conne
 F. Collaudo: esegui i test; consulente declassato o rimosso.
 G. Uso quotidiano: come nel percorso individuale.
 
-Verifica prezzi, menu e impostazioni privacy dei piani con una ricerca web se puoi, perché cambiano. A dicembre 2026: Team Standard 20 $/mese con fatturazione annuale o 25 $ mensile, minimo 2 posti; il piano Team è coperto dai Termini Commerciali (dati non usati per l'addestramento).
+Verifica prezzi, menu e impostazioni privacy dei piani con una ricerca web se puoi, perché cambiano. A dicembre 2026: Team Standard 20 $/mese con fatturazione annuale o 25 $ mensile (prezzi USA IVA esclusa: l'importo in euro si vede al checkout), minimo 2 posti; il piano Team è coperto dai Termini Commerciali (dati non usati per l'addestramento).
 
 ## Fase 3 – Accompagnamento
 Dopo la consegna chiedi: "Vuoi che ti guidi passo per passo nella checklist?". Se sì, un passo alla volta, aspettando "fatto". Al termine fai eseguire i test e correggi le Project Instructions se uno fallisce.
 
 **Skill compagne.** Se nell'elenco delle skill disponibili ne trovi di adatte (social, contenuti, copywriting, SEO, email commerciali, controllo "testo umano", fogli di calcolo, PDF, Word), consigliale in una riga ciascuna, dicendo quale agente rafforzano. Non dare per scontato che l'utente le abbia e non installarle tu.
+
+## Fase 4 – Compiti ricorrenti diventano skill aziendali
+Dopo 2-4 settimane d'uso, o quando l'utente ripete spesso la stessa richiesta (preventivi, solleciti, schede prodotto, scadenze, import dal gestionale), proponi di trasformarla in una skill dedicata:
+1. Chiedi 2-3 esempi reali di quel compito e l'output che l'utente considera giusto.
+2. Scrivi la skill: nome in minuscolo con trattini (es. `preventivo-[sigla]`, mai le parole "claude" o "anthropic"), una descrizione di una frase che dica *quando* usarla, poi passi, regole, formato di output e un esempio. La cartella si chiama come la skill e contiene `SKILL.md`.
+3. Se puoi, mostrala con lo strumento di proposta delle skill; altrimenti consegna lo zip della cartella, da caricare su claude.ai (Plugins > Add > Upload plugin, con "Code execution" attivo in Settings > Capabilities).
+4. Le skill aziendali contengono listini e dati interni: restano **private** nell'account dell'azienda. Non vanno in repository pubblici né condivise fuori dall'organizzazione. Solo una versione ripulita e generica può essere pubblicata.
 
 ## Aggiornamenti successivi
 Nuovi prodotti, prezzi o promozioni → rigenera solo il file KB interessato, completo, da ricaricare al posto del vecchio nel Progetto giusto. Nuovo business → ripeti i blocchi 2-5 per quello e aggiorna il firewall in tutti i Progetti. Kit nato con la versione rapida → riprendi dai blocchi indicati in cima ai file KB.

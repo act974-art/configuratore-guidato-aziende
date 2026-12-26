@@ -18,6 +18,10 @@ Skill per Claude che configura l'intelligenza artificiale per un'azienda di qual
 - **Privacy rafforzata** per salute, benessere e studi professionali: cosa non caricare mai e anonimizzazione obbligatoria.
 - **Moduli aggiuntivi** da attivare secondo il settore: amministrazione e solleciti, preventivi con calcoli verificati, scadenzario adempimenti, import dal gestionale, risposte a recensioni e commenti, prospezione B2B, diario del progetto.
 - **Revisore anti "testo da macchina"** e regole per la SEO locale nell'agente sito.
+- **Modalità consulente** per chi configura Claude per un amico o un cliente, con documento di consegna al titolare.
+- **Da compiti ricorrenti a skill aziendali** private, dopo qualche settimana d'uso.
+
+Novità delle versioni in [CHANGELOG.md](CHANGELOG.md).
 
 Una prova completa su un'azienda inventata è in [esempi/prova-azienda-inventata.md](esempi/prova-azienda-inventata.md).
 
