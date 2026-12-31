@@ -1,5 +1,13 @@
 # Changelog
 
+## v5 · 31 dicembre 2026
+- Principio: la skill non contiene dati di nessuna azienda; tutto nasce dalle risposte o da bozze proposte e confermate.
+- Bozze di settore (FAQ, parole, temi social, policy, calendario) da confermare; mai bozze di prezzi, tempi, garanzie o obblighi di legge.
+- Calendario dei prossimi 6 mesi in bozza, date locali da verificare.
+- Nuove domande: ruoli dei collaboratori, lingue dei clienti, regione, obiettivi e tempo del primo mese.
+- Nuovi file: 00_Primi_30_Giorni.md e 00_Scheda_Collaboratori.md.
+- Regola lingue nelle Project Instructions, controllo traduzioni nel revisore e nuovo test.
+
 ## v4 · 26 dicembre 2026
 - Modalità consulente: consenso del titolare, ruoli, documento di consegna e rimozione dell'Admin.
 - Lavoro da telefono: file anche come testo, passi da computer segnati con 💻.

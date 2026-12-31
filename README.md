@@ -20,6 +20,8 @@ Skill per Claude che configura l'intelligenza artificiale per un'azienda di qual
 - **Revisore anti "testo da macchina"** e regole per la SEO locale nell'agente sito.
 - **Modalità consulente** per chi configura Claude per un amico o un cliente, con documento di consegna al titolare.
 - **Da compiti ricorrenti a skill aziendali** private, dopo qualche settimana d'uso.
+- **Bozze da confermare**: dove serve, la skill propone FAQ, temi social, policy e calendario adatti al settore; chi risponde conferma o corregge. Prezzi, tempi e obblighi di legge si chiedono sempre.
+- **Piano dei primi 30 giorni**, **scheda per i collaboratori** e **risposte in più lingue**.
 
 Novità delle versioni in [CHANGELOG.md](CHANGELOG.md).
 
